@@ -1,6 +1,3 @@
-# Fichiers locaux exclus de GitHub
-planning/
-
 # Python
 .venv/
 venv/

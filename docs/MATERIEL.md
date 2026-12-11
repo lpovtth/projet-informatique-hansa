@@ -1,6 +1,6 @@
 # Inventaire du matériel disponible — Projet HANSA 303 (Voile inclusive)
 
-> **Base évolutive** : ce fichier recense l'intégralité du matériel identifié sur les photographies du 11/12/2026. D'autres composants ou capteurs pourront être ajoutés au fil du projet ; toute modification doit être reportée à l'identique en local et sur GitHub (voir [AGENTS.md](../AGENTS.md)).
+> **Base évolutive** : ce fichier recense l'intégralité du matériel identifié sur les photographies du 11/12/2026. D'autres composants ou capteurs pourront être ajoutés au fil du projet.
 
 ---
 
@@ -23,7 +23,7 @@
 | Composant | Référence / Modèle | Qté observée | Caractéristiques & Brochage | Rôle prévu (CDC) |
 |---|---|---|---|---|
 | **Carte microcontrôleur** | **ELEGOO MEGA 2560 R3** *(compatible Arduino Mega 2560)* | 1 | 5V logique, 54 E/S numériques, **16 entrées analogiques (`A0`–`A15`)**, **4 ports UART matériels** (`Serial`, `Serial1` 18/19, `Serial2` 16/17, `Serial3` 14/15), I2C (`SDA 20` / `SCL 21`) | Carte embarquée **Arduino** sur HANSA (acquisition capteurs + pilotage actionneurs) |
-| **Capteur d'angle 360° (potentiomètre effet Hall)** | **TOPVR® `MRV24-360`** *(lot `2605C`)* | 1 | Sans contact, rotation continue **360°** sans butée mécanique. **`VCC: 5V`**, **`OUT: 0–5V`**. Fils : **Rouge = +5V**, **Noir = GND**, **Bleu = OUT (analogique)** | **Girouette** — mesure de la direction relative du vent (`0°–360°`). Test prêt : [test_potentiometre.ino](../arduino/test_potentiometre/test_potentiometre.ino) |
+| **Capteur d'angle 360° (potentiomètre effet Hall)** | **TOPVR® `MRV24-360`** *(lot `2605C`)* | 1 | Sans contact, rotation continue **360°** sans butée mécanique. **`VCC: 5V`**, **`OUT: 0–5V`**. Fils : **Rouge = +5V**, **Noir = GND**, **Bleu = OUT (analogique)** | **Girouette** — mesure de la direction relative du vent (`0°–360°`) |
 | **Module GPS** | **u-blox `NEO-6M-0-001`** *(carte `GY-GPS6MV2`)* + antenne céramique externe (IPEX/u.FL) | 1 | Interface série UART (`VCC`, `RX`, `TX`, `GND`), 9600 bauds par défaut, trames NMEA | Géolocalisation / vitesse fond (optionnel — non imposé par le CDC mais disponible) |
 
 ---
