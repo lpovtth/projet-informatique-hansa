@@ -1,0 +1,19 @@
+# Fichiers locaux exclus de GitHub
+planning/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Éditeurs et système
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.tmp
